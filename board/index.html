@@ -7462,8 +7462,8 @@ const LESSONS={
 
  // 2. corner from the left, cleared: the ball falls outside the box, where the CH waits and shoots at once.
  //    ダメな例 = everyone goes into the box: the clearance is theirs, and the long ball finds their FW against one LB.
- "tp-ck-2nd":{pos:"TEAM",hidden:true,name:"コーナーキック：こぼれ球とうしろの2人",en:"CORNER · SECOND BALL",desc:"はね返されたボールはエリアの外へ。そこに1人、うしろに2人",min:"約2分",
-  chapters:[ LCH({t:"コーナーキック：こぼれ球とうしろの2人",n:3,cam:1.3,
+ "tp-ck-2nd":{pos:"TEAM",hidden:true,name:"コーナーキック：こぼれ球と、うしろは相手の残り＋1人",en:"CORNER · SECOND BALL",desc:"はね返されたボールはエリアの外へ。そこに1人、うしろは相手の残り＋1人",min:"約2分",
+  chapters:[ LCH({t:"コーナーキック：こぼれ球と、うしろは相手の残り＋1人",n:3,cam:1.3,
    who:{K:"m GK",L:"m LB",B:"m CB",Q:"m RB",H:"m LH",C:"m CH",R:"m RH",F:"m FW",G:"o GK",dL:"o SB",dC:"o CB",dR:"o SB",m:"o MF",s:"o SH",s2:"o SH",oF:"o FW"},
    P0:{H:[0.7,0.7],F:[22,10],B:[26,11],R:[31,12],C:[24,16],L:[21.5,35.5],Q:[28.5,35.5],K:[25,50],
        G:[25.5,2],s2:[20.2,6.4],m:[22.4,8.2],dC:[26.4,9.2],dR:[30.6,10.2],dL:[29.5,14.5],s:[9,8.5],oF:[25,32]},
@@ -7483,7 +7483,7 @@ const LESSONS={
     {cap:"✕ 点を取りたくて、CHもRBもゴール前に入った",ball:"H",wait:600,mv:{C:[23.5,12.5],Q:[34,9.5]}},
     {cap:"コーナーをはね返されて、エリアの外で相手のSBが拾った",ball:"dL",mv:{dL:[25.5,15.5]}},
     {cap:"前に残っていたFWへ大きくけられた。うしろはLBだけなので、ピンチ",ball:"oF"},
-    {cap:"こぼれ球の場所に1人、うしろに2人は、いつも残しておく",ball:"oF",wait:900}]}) ]},
+    {cap:"こぼれ球の場所に1人、うしろには相手の残り＋1人を、いつも残しておく",ball:"oF",wait:900}]}) ]},
 
  // 3. short corner: the CH comes short, only their SH is near — 2 v 1. The kicker steps in for the ball back, carries into
  //    the box, the stone comes out to him, and the FW goes into the near post that opened (level with the stone: onside).
@@ -7676,7 +7676,7 @@ const LESSONS={
 
  // ---------- the series cards ----------
  "tp-s-attack":{pos:"TEAM",wide:true,name:"チームで攻める：セットプレー編",en:"SET PIECES · ATTACK",desc:"コーナー、スローイン、フリーキック。役わりを分けて、みんなで点を取る",min:"約10分・5章",
-  from:[["tp-ck-near","コーナーキック：ニアでそらしてファー"],["tp-ck-2nd","コーナーキック：こぼれ球とうしろの2人"],["tp-ck-short","ショートコーナーで2対1"],["tp-throw","スローイン：はなれてもどって受ける"],["tp-fk","サイドのフリーキック：ラインの高さから走る"]]},
+  from:[["tp-ck-near","コーナーキック：ニアでそらしてファー"],["tp-ck-2nd","コーナーキック：こぼれ球と、うしろは相手の残り＋1人"],["tp-ck-short","ショートコーナーで2対1"],["tp-throw","スローイン：はなれてもどって受ける"],["tp-fk","サイドのフリーキック：ラインの高さから走る"]]},
  "tp-s-defend":{pos:"TEAM",wide:true,name:"チームで守る：セットプレー編",en:"SET PIECES · DEFEND",desc:"相手のコーナー、スローイン、フリーキック。立つ場所と役わりを決めて守る",min:"約8分・4章",
   from:[["tp-dck","相手のコーナー：ストーンとマーク"],["tp-dshort","相手のショートコーナー：2対2にする"],["tp-dthrow","相手のスローイン：ゴール側でマーク"],["tp-dfk","相手のサイドのフリーキック：ラインをそろえる"]]},
 // s-tr.js
@@ -8274,7 +8274,7 @@ const LESSONS={
     {cap:"逆サイドはしぼって待ち、ボールがもどったら大きく広がる",ball:"dC",wait:900}]}) ]},
 
  // ---------------- 崩しの最後編 ----------------
- "tw-fn-near":{pos:"TEAM",hidden:true,name:"ニアで、CBの前に入る",en:"NEAR POST",desc:"ゴール前はニア・ファー・マイナスの3か所。うしろの2人はのこる",min:"約2分",
+ "tw-fn-near":{pos:"TEAM",hidden:true,name:"ニアで、CBの前に入る",en:"NEAR POST",desc:"ゴール前はニア・ファー・マイナスの3か所。うしろは相手の残り＋1人がのこる",min:"約2分",
   chapters:[ LCH({t:"ニアで、CBの前に入る",n:3,cam:1.3,
    who:{K:"m GK",L:"m LB",B:"m CB",Q:"m RB",H:"m LH",C:"m CH",R:"m RH",F:"m FW",G:"o GK",dL:"o SB",dC:"o CB",dR:"o SB",s2:"o SH",m:"o MF",s:"o SH",oF:"o FW"},
    P0:{K:[25,54],B:[26,40],L:[20,39],Q:[41,25],C:[31,22],H:[14,17],R:[41,12],F:[26,14],G:[25,3],dC:[27,9],dL:[21,9],dR:[41,15.2],s2:[19,19],m:[28,18],s:[37,21],oF:[26,33]},
@@ -8364,24 +8364,24 @@ const LESSONS={
     {cap:"✕ エリアの外にだれもいないので、相手のMFがひろった",ball:"m",mv:{m:[30,15.5]}},
     {cap:"CHはエリアの外で待つ。こぼれ球を先にひろう",ball:"m",wait:900}]}) ]},
 
- "tw-fn-rest":{pos:"TEAM",hidden:true,name:"攻めながら、うしろの2人",en:"REST DEFENCE",desc:"攻めているときも、CBとLBは相手のFWのそばにのこる",min:"約2分",
-  chapters:[ LCH({t:"攻めながら、うしろの2人",n:3,cam:1.3,
+ "tw-fn-rest":{pos:"TEAM",hidden:true,name:"攻めながら、うしろは相手の残り＋1人",en:"REST DEFENCE",desc:"攻めているときも、うしろは相手の残り＋1人。相手FWが1人なら、CBとLBの2人がそばにのこる",min:"約2分",
+  chapters:[ LCH({t:"攻めながら、うしろは相手の残り＋1人",n:3,cam:1.3,
    who:{K:"m GK",L:"m LB",B:"m CB",Q:"m RB",H:"m LH",C:"m CH",R:"m RH",F:"m FW",G:"o GK",dL:"o SB",dC:"o CB",dR:"o SB",s2:"o SH",m:"o MF",s:"o SH",oF:"o FW"},
    P0:{K:[25,52],B:[26,38],L:[19,37],Q:[40,18],C:[30,17],H:[19,9],R:[42,7],F:[29,7.5],G:[26,3],dC:[27.5,5],dL:[21,6.5],dR:[41,10.5],s2:[17,17],m:[28,13],s:[36,15],oF:[25,33]},
    steps:[
     {cap:"RHがゴールラインの近くでボールを持った",ball:"R",look:{dR:[42,7]}},
-    {cap:"うしろでは、CBとLBが相手のFWの近くにのこっている",ball:"R",mv:{B:[26,35.5],L:[20.5,37]},look:{B:[25,33],L:[25,33]},press:false},
+    {cap:"うしろでは、CBとLBが相手のFWの近くにのこっている。相手の残り1人＋1人で、2人",ball:"R",mv:{B:[26,35.5],L:[20.5,37]},look:{B:[25,33],L:[25,33]},press:false},
     {cap:"RHのクロスを、相手のCBがはね返した",ball:"dC",steal:true},
     {cap:"相手のCBが大きくけり出した。ボールは相手のFWの方へ",ball:[25.5,30],look:{B:[25.5,30],L:[25.5,30],oF:[25.5,30]}},
     {cap:"LBはすぐ、CBのななめうしろへ",ball:[25.5,30],mv:{L:[22.5,39]},look:{L:[25.5,30]}},
     {cap:"CBが相手のFWより先に前へ出て、ボールをとる",ball:"B",mv:{B:[26.3,31.3]}},
     {cap:"とったら、すぐ前のCHへ。もう一度攻める",ball:"C",mv:{C:[28,24]}},
-    {cap:"うしろに2人のこっていたから、すぐ攻めなおせる",ball:"C",wait:900}],
+    {cap:"相手の残り＋1人がうしろにいたから、すぐ攻めなおせる",ball:"C",wait:900}],
    slow:{1:{cap:"①攻めているときも、CBとLBは相手のFWの近くにのこる",wait:900},
     4:{cap:"②LBはCBのななめうしろへ。2人で1人を見る",wait:900},
     5:{cap:"③CBは相手のFWより先に前へ出て、ボールをとる",wait:900}},
    bad:[
-    {cap:"ダメな例：うしろの2人も攻めに上がる",ball:"R",mv:{B:[27,24],L:[19,24]},look:{dR:[42,7]}},
+    {cap:"ダメな例：うしろのCBとLBも攻めに上がる",ball:"R",mv:{B:[27,24],L:[19,24]},look:{dR:[42,7]}},
     {space:[[25,42,5]],cap:"✕ CBとLBもゴール前を見に上がって、うしろには相手のFWだけ",ball:"R",press:false,wait:600},
     {cap:"RHのクロスを、相手のCBがはね返した",ball:"dC",steal:true},
     {cap:"✕ 大きくけり出されて、相手のFWが1人でゴールへ走る",ball:[26,43],mv:{oF:[26,40]}},
@@ -8390,8 +8390,8 @@ const LESSONS={
  // the series cards (wide:true — one wide side view for every chapter, so the far side can be seen)
  "tw-s-side":{pos:"TEAM",wide:true,name:"チームで攻める：サイド攻撃編",en:"ATTACK TOGETHER · DOWN THE SIDE",desc:"SBとSHの縦の関係、追いこし、CHのささえ。逆サイドはしぼって待つ",min:"約12分・6章",
   from:[["tw-sd-vert","SBとSHは縦の関係"],["tw-sd-inside","SHが中へ、SBが外へ"],["tw-sd-ovl","外を追いこす（オーバーラップ）"],["tw-sd-under","内側を追いこす（アンダーラップ）"],["tw-sd-back","つまったら、CHへもどす"],["tw-sd-switch","こんだら、うしろから逆サイドへ"]]},
- "tw-s-finish":{pos:"TEAM",wide:true,name:"チームで攻める：崩しの最後編",en:"ATTACK TOGETHER · THE FINAL THIRD",desc:"ニア・ファー・マイナスとこぼれ球。うしろの2人はのこる",min:"約10分・5章",
-  from:[["tw-fn-near","ニアで、CBの前に入る"],["tw-fn-far","ファーには、おくれて入る"],["tw-fn-cut","角度のないシュートより、マイナス"],["tw-fn-second","こぼれ球をねらう"],["tw-fn-rest","攻めながら、うしろの2人"]]},
+ "tw-s-finish":{pos:"TEAM",wide:true,name:"チームで攻める：崩しの最後編",en:"ATTACK TOGETHER · THE FINAL THIRD",desc:"ニア・ファー・マイナスとこぼれ球。うしろは相手の残り＋1人がのこる",min:"約10分・5章",
+  from:[["tw-fn-near","ニアで、CBの前に入る"],["tw-fn-far","ファーには、おくれて入る"],["tw-fn-cut","角度のないシュートより、マイナス"],["tw-fn-second","こぼれ球をねらう"],["tw-fn-rest","攻めながら、うしろは相手の残り＋1人"]]},
 // ---- end of lessons from app/lessons-draft ----
  "fw-ura":{pos:"FW",name:"裏へぬける",
   sc:(()=>{ const P0={C:[25,42],F:[25,25.5],d1:[15,24.5],d2:[25,23.5],d3:[35,24.5],G:[25,3]};
