@@ -1218,8 +1218,8 @@ const D = [
   {id:"d5", cat:"dribble", name:"クライフ ターン", g:[11,12], pl:["front","park"], need:["ball","cone"], secs:45, sets:2,
     how:["ペットボトルに向かってドリブル","けるふりをして、足の内がわでボールを、立ち足のうしろへ通す","くるっと回って、反対へドリブル"],
     pt:"「ける」と思わせる大きなふりあげが大事。通したら、すぐスピードアップ。", rec:null},
-  {id:"d6", cat:"dribble", name:"顔を上げて ドリブル", g:[9,12], pl:["front","park"], need:["ball"], secs:60, sets:1,
-    how:["自由にドリブルする","5歩に1回、顔を上げて、見えた物を声に出して言う（「木！」「車！」など）","だれかいたら、指で出した数を言ってもらう"],
+  {id:"d6", cat:"dribble", name:"顔を上げて ドリブル", g:[9,12], pl:["park"], need:["ball"], secs:60, sets:1,
+    how:["自由にドリブルする","5歩に1回、顔を上げて、見えた物を声に出して言う（「木！」「鳥！」など）","だれかいたら、指で出した数を言ってもらう"],
     pt:"試合では、まわりを見ながらドリブルする。ボールは足のうらがわの感じでさわる。", rec:null},
   {id:"d7", cat:"dribble", name:"またぎで ぬく", g:[10,12], pl:["front","park"], need:["ball","cone"], secs:60, sets:2,
     how:["ペットボトルを相手だと思って、ゆっくり近づく","1mくらい手前で、またぎ（シザース）","またいだのと反対がわへ、アウトサイドでぬける"],
@@ -1580,6 +1580,7 @@ function renderToday(){
     <h2>きょうは、どこで れんしゅうする？</h2>
     <div class="seg" role="group" aria-label="場所">${Object.entries(PLACES).map(([k,v])=>`<button data-place="${k}" aria-pressed="${S.place===k}">${v}</button>`).join("")}</div>
     ${S.place==="in"?`<p class="note">家の中では、やわらかいボールか、まわりに物がない広いところで。キックはしないメニューになるよ。おうちの人にきいてからやろう。</p>`:""}
+    ${S.place==="front"?`<p class="note">家の前では、道路に出ないこと。ボールが道路に出たら、車が来ないか見て、おうちの人といっしょにとりに行こう。</p>`:""}
     <p class="label">じかん</p>
     <div class="seg" role="group" aria-label="時間">${[10,15,20,30].map(m=>`<button data-mins="${m}" aria-pressed="${S.mins===m}">${m}分</button>`).join("")}</div>
     ${S.place!=="in"?`<p class="label">つかえる物</p>
